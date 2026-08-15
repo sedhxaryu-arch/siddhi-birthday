@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Siddhi ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================================
+     LOADING SCREEN
+========================================= -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-heart">♡</div>
+
+        <h2>Preparing something special...</h2>
+
+        <div class="loader-line">
+            <span></span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================
+     MUSIC
+========================================= -->
+
+<audio id="birthdayMusic" loop>
+    <source src="assets/song.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" class="music-button">
+    <span id="musicIcon">♫</span>
+</button>
+
+
+<!-- =========================================
+     PARTICLE BACKGROUND
+========================================= -->
+
+<canvas id="particleCanvas"></canvas>
+
+
+<!-- =========================================
+     BALLOONS
+========================================= -->
+
+<div class="balloons">
+
+    <div class="balloon balloon1"></div>
+    <div class="balloon balloon2"></div>
+    <div class="balloon balloon3"></div>
+    <div class="balloon balloon4"></div>
+    <div class="balloon balloon5"></div>
+
+</div>
+
+
+<!-- =========================================
+     HERO
+========================================= -->
+
+<section id="hero" class="section active">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            A LITTLE SURPRISE FOR YOU
+        </p>
+
+        <div class="glow-line"></div>
+
+        <h1>
+            Something<br>
+            <span>Beautiful</span>
+            Awaits...
+        </h1>
+
+        <p class="hero-description">
+            A tiny journey made especially for someone special.
+        </p>
+
+        <button id="enterButton" class="main-button">
+            <span>ENTER THE SURPRISE</span>
+            <b>→</b>
+        </button>
+
+    </div>
+
+    <div class="scroll-indicator">
+        <span>SCROLL</span>
+        <div></div>
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     BIRTHDAY REVEAL
+========================================= -->
+
+<section id="birthday" class="section">
+
+    <div class="section-glow"></div>
+
+    <div class="birthday-content">
+
+        <p class="eyebrow">
+            TODAY IS ALL ABOUT YOU
+        </p>
+
+        <h2 class="birthday-title">
+            Happy Birthday
+        </h2>
+
+        <h3 class="name">
+            SIDDHI
+        </h3>
+
+        <div class="age">
+            <span>15</span>
+            <div>
+                <small>YEARS</small>
+                <strong>TO</strong>
+                <small>16</small>
+            </div>
+        </div>
+
+        <p class="birthday-text">
+            May this new chapter of your life be filled with
+            happiness, laughter, unforgettable memories and
+            countless beautiful moments.
+        </p>
+
+        <button class="next-button" data-target="memories">
+            Discover the memories ↓
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     MEMORIES / PHOTOS
+========================================= -->
+
+<section id="memories" class="section">
+
+    <div class="section-header">
+
+        <p class="eyebrow">FOUR MOMENTS</p>
+
+        <h2>
+            Beautiful<br>
+            <span>Memories</span>
+        </h2>
+
+        <p>
+            Four pictures. Four moments.
+            A thousand memories.
+        </p>
+
+    </div>
+
+
+    <div class="photo-gallery">
+
+        <div class="photo-card card1">
+
+            <div class="photo-number">01</div>
+
+            <img src="assets/photo1.jpg" alt="Memory 1">
+
+            <div class="photo-caption">
+                <span>A moment</span>
+                <strong>to remember</strong>
+            </div>
+
+        </div>
+
+
+        <div class="photo-card card2">
+
+            <div class="photo-number">02</div>
+
+            <img src="assets/photo2.jpg" alt="Memory 2">
+
+            <div class="photo-caption">
+                <span>A smile</span>
+                <strong>worth keeping</strong>
+            </div>
+
+        </div>
+
+
+        <div class="photo-card card3">
+
+            <div class="photo-number">03</div>
+
+            <img src="assets/photo3.jpg" alt="Memory 3">
+
+            <div class="photo-caption">
+                <span>A beautiful</span>
+                <strong>memory</strong>
+            </div>
+
+        </div>
+
+
+        <div class="photo-card card4">
+
+            <div class="photo-number">04</div>
+
+            <img src="assets/photo4.jpg" alt="Memory 4">
+
+            <div class="photo-caption">
+                <span>And one more</span>
+                <strong>for forever</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <button class="next-button" data-target="letter">
+        There's something I want to say ↓
+    </button>
+
+</section>
+
+
+<!-- =========================================
+     LETTER
+========================================= -->
+
+<section id="letter" class="section">
+
+    <div class="letter-background"></div>
+
+    <div class="letter-wrapper">
+
+        <p class="eyebrow">
+            A FEW WORDS FOR YOU
+        </p>
+
+        <h2>
+            Open the<br>
+            <span>Letter</span>
+        </h2>
+
+
+        <div id="envelope" class="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper">
+
+                <div class="letter-content">
+
+                    <p class="letter-greeting">
+                        Dear Siddhi,
+                    </p>
+
+                    <p id="typedMessage"></p>
+
+                    <p class="letter-end">
+                        — With lots of love ❤️
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+        </div>
+
+
+        <button id="openLetter" class="main-button">
+            OPEN LETTER
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     CAKE
+========================================= -->
+
+<section id="cake" class="section">
+
+    <div class="cake-stars"></div>
+
+    <div class="cake-content">
+
+        <p class="eyebrow">
+            MAKE A WISH
+        </p>
+
+        <h2>
+            One Last<br>
+            <span>Wish...</span>
+        </h2>
+
+        <p class="cake-instruction">
+            Tap the candles to make a wish ✨
+        </p>
+
+
+        <div class="cake-scene">
+
+            <div class="cake-glow"></div>
+
+            <div class="cake">
+
+                <!-- Candles -->
+
+                <div class="candle candle1">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle candle2">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle candle3">
+                    <div class="flame"></div>
+                </div>
+
+
+                <!-- Cake -->
+
+                <div class="cake-top">
+
+                    <div class="icing icing1"></div>
+                    <div class="icing icing2"></div>
+                    <div class="icing icing3"></div>
+                    <div class="icing icing4"></div>
+
+                </div>
+
+                <div class="cake-body">
+
+                    <div class="cake-stripe"></div>
+                    <div class="cake-stripe second"></div>
+
+                </div>
+
+                <div class="cake-bottom"></div>
+
+            </div>
+
+        </div>
+
+
+        <button id="wishButton" class="main-button hidden">
+            MAKE A WISH ✨
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FINAL
+========================================= -->
+
+<section id="final" class="section">
+
+    <div id="fireworks"></div>
+
+    <div class="final-content">
+
+        <div class="final-sparkle">✦</div>
+
+        <p class="eyebrow">
+            AND FINALLY...
+        </p>
+
+        <h2>
+            Happy Birthday
+        </h2>
+
+        <h3>
+            SIDDHI
+        </h3>
+
+        <div class="final-divider">
+            <span></span>
+            ♡
+            <span></span>
+        </div>
+
+        <p class="final-message">
+            Here's to 16 years of being wonderful,
+            and to all the beautiful years still waiting
+            to be written.
+        </p>
+
+        <p class="final-love">
+            Keep smiling. Keep shining. ❤️
+        </p>
+
+        <button id="restartButton" class="main-button">
+            EXPERIENCE AGAIN ↻
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     CONFETTI
+========================================= -->
+
+<div id="confetti"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
